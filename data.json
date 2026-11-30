@@ -1,8 +1,8 @@
 {
   "version": 3,
   "meta": {
-    "rev": 17,
-    "updatedAt": "2026-11-30T06:51:07.904Z"
+    "rev": 18,
+    "updatedAt": "2026-11-30T07:02:58.036Z"
   },
   "settings": {
     "groupRate": 300,
@@ -2302,10 +2302,70 @@
         "sent": {},
         "adjust": {
           "st_1785818776739e97q": {
-            "credit": 1,
+            "credit": 2,
             "extra": 0,
             "rate": null,
             "note": "ชดเชย 1 ครั้งจาก พ.ย. (ฟิสิกส์ ม.4) รอยืนยัน"
+          },
+          "st_17858187767390f1k": {
+            "credit": 2,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_1785818776739ono2": {
+            "credit": 5,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_1785818776739qhpu": {
+            "credit": 3,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_17858187767393m8b": {
+            "credit": 2,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_1785818776739nndw": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_mvt1pnb0efikg": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_mvt1q3k675wvd": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_mvt1qcj5f56r7": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_mvt1sfpc125wt": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
+          },
+          "st_mvt1v3li5lajp": {
+            "credit": 1,
+            "extra": 0,
+            "rate": null,
+            "note": ""
           }
         }
       }
