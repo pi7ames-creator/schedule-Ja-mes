@@ -1,8 +1,8 @@
 {
   "version": 3,
   "meta": {
-    "rev": 16,
-    "updatedAt": "2026-11-30T06:47:23.673Z"
+    "rev": 17,
+    "updatedAt": "2026-11-30T06:51:07.904Z"
   },
   "settings": {
     "groupRate": 300,
@@ -1916,7 +1916,9 @@
           "price": 400,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-29"
+          ],
           "off": []
         },
         {
@@ -1930,7 +1932,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-29"
+          ],
           "off": []
         },
         {
@@ -1946,7 +1950,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-29"
+          ],
           "off": []
         },
         {
@@ -1962,7 +1968,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-30"
+          ],
           "off": []
         },
         {
@@ -1978,7 +1986,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-30"
+          ],
           "off": []
         },
         {
@@ -1994,7 +2004,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-30"
+          ],
           "off": []
         },
         {
@@ -2010,7 +2022,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-31"
+          ],
           "off": []
         },
         {
@@ -2024,7 +2038,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-31"
+          ],
           "off": []
         },
         {
@@ -2040,7 +2056,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-31"
+          ],
           "off": []
         },
         {
@@ -2100,7 +2118,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-26"
+          ],
           "off": []
         },
         {
@@ -2190,7 +2210,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-27"
+          ],
           "off": []
         },
         {
@@ -2236,7 +2258,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-28"
+          ],
           "off": []
         },
         {
@@ -2252,7 +2276,9 @@
           "price": null,
           "note": "",
           "flex": false,
-          "skip": [],
+          "skip": [
+            "2026-12-28"
+          ],
           "off": []
         },
         {
@@ -2339,6 +2365,10 @@
     {
       "studentId": "st_1785818776739qhpu",
       "date": "2026-11-08"
+    },
+    {
+      "studentId": "st_1785818776739e97q",
+      "date": "2026-12-30"
     }
   ]
 }
